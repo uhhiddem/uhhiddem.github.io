@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+.columnleft {
+  float: left;
+  width: 100%;
+  padding: 0;
+}
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+@media screen and (max-width: 700px) {
+  .columnleft {
+    float: left;
+    width: 100%;
+    padding: 15px;
+  }
+}
+.columnright {
+  float: right;
+  width: 100%;
+  padding: 0;
+}
+@media screen and (max-width: 400px){
+    p { 
+     width: 20%;
+    }
+}
+@media screen and (max-width: 1200px){
+    h2 { 
+     
+     padding: 0;
+    }
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: DodgerBlue;
+}
+p {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+@media screen and (max-width: 700px) {
+  .columnright {
+    width: 100%;
+  }
+}
+a:link, a:visited {
+  background-color:  rgb(124, 114, 100);
+  color: white;
+  padding: 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+a {
+  font-size: small;
+}
+a:hover {
+  background-color: rgb(54, 31, 73);
+}
+body, html {
+  margin: 0;
+  padding: 0;
+}

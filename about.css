@@ -1,0 +1,23 @@
+a:link, a:visited {
+  background-color:  rgb(54, 61, 90);
+  color: white;
+  padding: 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+a {
+  font-size: small;
+}
+a:hover {
+  background-color: rgb(83, 50, 121);
+}
+
+body {background-color:cornflowerblue}
+ h1 {color: white;}
+    h2 {color: white;}
+    h3 {color: white;}
+    p {color: white; font-family: 'Lucida Sans Regular',}
+    img {
+ width: 40%
+ }
